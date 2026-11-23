@@ -250,12 +250,6 @@ var lobby_manager:LobbyManager_
 var overlay_manager:OverlayManager_
 
 func _ready():
-	# uncomment to test against a second canary discord client
-	#if OS.has_feature("standalone"):
-	#	OS.set_environment("DISCORD_INSTANCE_ID", "1")
-	#else:
-	#	OS.set_environment("DISCORD_INSTANCE_ID", "0")
-	
 	discore_core_ = load("res://HevLib Discord RPC/lib/discord_core.gdns").new()
 	if discore_core_:
 		discore_core_.create(1311218697922412574, CreateFlags.NoRequireDiscord)
