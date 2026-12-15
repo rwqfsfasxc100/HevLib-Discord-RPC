@@ -10,9 +10,11 @@ reloadable=true
 OSX.64="res://HevLib Discord RPC/lib/DLL/libdiscord-game-sdk-godot.dylib"
 Windows.64="res://HevLib Discord RPC/lib/DLL/discord-game-sdk-godot.dll"
 X11.64="res://HevLib Discord RPC/lib/DLL/libdiscord-game-sdk-godot.so"
+Server.64="res://HevLib Discord RPC/lib/DLL/libdiscord-game-sdk-godot.so"
 
 [dependencies]
 
 OSX.64=[ "res://HevLib Discord RPC/lib/DLL/discord_game_sdk.dylib" ]
 Windows.64=[ "res://HevLib Discord RPC/lib/DLL/discord_game_sdk.dll" ]
 X11.64=[ "res://HevLib Discord RPC/lib/DLL/libdiscord_game_sdk.so" ]
+Server.64=[ "res://HevLib Discord RPC/lib/DLL/libdiscord_game_sdk.so" ]
