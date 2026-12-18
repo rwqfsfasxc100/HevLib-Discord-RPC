@@ -34,4 +34,4 @@ is_library=true
 
 manifest_version=2.3
 manifest_url="https://raw.githubusercontent.com/rwqfsfasxc100/HevLib-Discord-RPC/refs/heads/main/mod.manifest"
-expected_manifest_path="res://HevLib Discord RPC/mod.manifest"
+expected_manifest_path="res://HevLib Discord RPC/Mod.manifest"
